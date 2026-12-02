@@ -1,0 +1,20 @@
+{
+  "name": "h2",
+  "package": "h2",
+  "version": "1.0.0",
+  "title": "مكتبة h2 — بروتوكول HTTP/2 للغة APL",
+  "description": "بروتوكول HTTP/2. كلمات عربية للغة APL تلف حزمة h2.",
+  "entry": "h2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "h2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "h2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-h2"
+}
